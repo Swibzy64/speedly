@@ -53,19 +53,22 @@ function parseConfiguredServers(): SpeedTestServer[] {
     }
   }
 
-  const defaultUrl = import.meta.env.VITE_DEFAULT_SERVER_URL as string | undefined;
+  const defaultUrl =
+    (import.meta.env.VITE_DEFAULT_SERVER_URL as string | undefined) || 'https://speedly-rvyx.onrender.com';
   if (defaultUrl && defaultUrl.trim().startsWith('http')) {
     const cleanUrl = normalizeBaseUrl(defaultUrl);
     if (!servers.some((s) => s.baseUrl === cleanUrl)) {
       servers.unshift({
         id: 'env-default',
-        name: (import.meta.env.VITE_DEFAULT_SERVER_NAME as string) || 'Primary Speedly Node',
-        country: (import.meta.env.VITE_DEFAULT_SERVER_COUNTRY as string) || 'Configured',
-        countryCode: 'CFG',
-        city: (import.meta.env.VITE_DEFAULT_SERVER_CITY as string) || 'Primary',
+        name: (import.meta.env.VITE_DEFAULT_SERVER_NAME as string) || 'Speedly Global Node',
+        country: (import.meta.env.VITE_DEFAULT_SERVER_COUNTRY as string) || 'United States',
+        countryCode: 'US',
+        city: (import.meta.env.VITE_DEFAULT_SERVER_CITY as string) || 'Oregon',
         baseUrl: cleanUrl,
         ...DEFAULT_PATHS,
-        providerNote: 'Configured via VITE_DEFAULT_SERVER_URL',
+        providerNote: import.meta.env.VITE_DEFAULT_SERVER_URL
+          ? 'Configured via VITE_DEFAULT_SERVER_URL'
+          : 'Default Speedly Render node',
       });
     }
   }
