@@ -1,0 +1,13 @@
+{
+  "name": "speedly-node",
+  "version": "1.0.0",
+  "description": "LibreSpeed-compatible speed-testing node and optional share API for Speedly",
+  "type": "module",
+  "main": "server.mjs",
+  "scripts": {
+    "start": "node server.mjs"
+  },
+  "engines": {
+    "node": ">=18.0.0"
+  }
+}

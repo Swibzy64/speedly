@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" fill="none">
+  <rect width="64" height="64" rx="16" fill="#060913"/>
+  <rect x="2" y="2" width="60" height="60" rx="14" stroke="#1E293B" stroke-width="2"/>
+  <path d="M14 42C14 31.5066 22.5066 23 33 23C43.4934 23 52 31.5066 52 42" stroke="#1E293B" stroke-width="5" stroke-linecap="round"/>
+  <path d="M14 42C14 31.5066 22.5066 23 33 23C39.2 23 44.7 25.98 48.2 30.6" stroke="url(#speedlyGrad)" stroke-width="5" stroke-linecap="round"/>
+  <path d="M33 42L46 27" stroke="#22D3EE" stroke-width="3.5" stroke-linecap="round"/>
+  <circle cx="33" cy="42" r="4.5" fill="#060913" stroke="#22D3EE" stroke-width="3"/>
+  <circle cx="46" cy="27" r="2.5" fill="#A855F7"/>
+  <defs>
+    <linearGradient id="speedlyGrad" x1="14" y1="42" x2="48" y2="27" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#06B6D4"/>
+      <stop offset="1" stop-color="#8B5CF6"/>
+    </linearGradient>
+  </defs>
+</svg>
